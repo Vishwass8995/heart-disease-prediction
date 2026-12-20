@@ -4,7 +4,7 @@ A machine learning project that predicts whether a patient is at high or low ris
 
 > **Disclaimer:** This is a learning project, not a medical tool. It must not be used for real diagnosis.
 
-**🔗 Live demo:** `[add your Streamlit link here after deploying]`
+**🔗 Live demo:** https://heart-disease-prediction-hxq2nsfghedkhedkhqwfgk.streamlit.app/
 
 ## Results
 
