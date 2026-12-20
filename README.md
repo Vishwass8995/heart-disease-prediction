@@ -31,7 +31,7 @@ Logistic Regression scored highest and is also the easiest to explain, so it is 
 ## Dataset
 
 `heart.csv`: 918 records, 11 features plus the target `HeartDisease`.
-Source: `[add the link to where you downloaded the dataset]`
+Source: https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
 
 | Feature | Meaning |
 |---|---|
